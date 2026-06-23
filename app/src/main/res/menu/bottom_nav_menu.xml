@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home_home"
+        android:title="@string/title_home" />
+    <item
+        android:id="@+id/navigation_package"
+        android:icon="@drawable/ic_home_package"
+        android:title="@string/title_package" />
+
+    <item
+        android:id="@+id/navigation_book"
+        android:title="@string/title_book" />
+    <item
+        android:id="@+id/navigation_appointment"
+        android:icon="@drawable/ic_home_schedule"
+        android:title="@string/title_schedule" />
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_account"
+        android:title="@string/title_profile" />
+</menu>

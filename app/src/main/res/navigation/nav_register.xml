@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_register"
+    app:startDestination="@id/enterPhoneFragment">
+
+    <fragment
+        android:id="@+id/enterPhoneFragment"
+        android:name="com.example.do_an_tot_nghiep.page.Auth.EnterPhoneFragment"
+        tools:layout="@layout/fragment_enter_phone">
+        <action
+            android:id="@+id/action_enterPhone_to_verifyOtp"
+            app:destination="@id/verifyOtpFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/verifyOtpFragment"
+        android:name="com.example.do_an_tot_nghiep.page.Auth.VerifyOtpFragment"
+        tools:layout="@layout/fragment_verify_otp">
+        <action
+            android:id="@+id/action_verifyOtp_to_setPassword"
+            app:destination="@id/setPasswordFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/setPasswordFragment"
+        android:name="com.example.do_an_tot_nghiep.page.Auth.SetPasswordFragment"
+        tools:layout="@layout/fragment_set_password">
+        <action
+            android:id="@+id/action_setPassword_to_updateProfile"
+            app:destination="@id/updateProfileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/updateProfileFragment"
+        android:name="com.example.do_an_tot_nghiep.page.Auth.UpdateProfileFragment"
+        tools:layout="@layout/fragment_update_profile" />
+</navigation>

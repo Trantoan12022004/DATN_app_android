@@ -1,0 +1,155 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+    <!-- 2. Lớp phủ mờ (Ban đầu ẩn) -->
+    <View
+        android:id="@+id/view_dim_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone"
+        android:elevation="10dp" />
+
+    <View
+        android:id="@+id/view_dim_background1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone"
+        android:elevation="10dp" />
+
+    <!-- 3. Menu lựa chọn (Ban đầu ẩn) -->
+    <LinearLayout
+        android:id="@+id/layout_booking_menu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:elevation="15dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/fab_booking"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="16dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/btn_book_at_hospital"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:text="Đặt lịch khám tại viện"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:drawableStart="@drawable/datlich_taivien1"
+                    android:drawablePadding="12dp"
+                    android:background="?attr/selectableItemBackground"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Mũi tên nhỏ trỏ xuống FAB (Tùy chọn) -->
+        <View
+            android:layout_width="30dp"
+            android:layout_height="20dp"
+            android:background="@drawable/arrow_down_booking_home" />
+
+    </LinearLayout>
+
+    <!-- Nút tròn dấu cộng (FAB) nằm ĐÈ LÊN BottomNav -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_booking"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_add"
+        app:tint="@color/white"
+        app:backgroundTint="#1A56DB"
+        app:fabSize="normal"
+        app:elevation="12dp"
+        app:pressedTranslationZ="16dp"
+        app:layout_constraintTop_toTopOf="@id/bottom_nav"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="0dp"
+        app:shapeAppearanceOverlay="@style/CircleShape"
+        app:borderWidth="0dp" />
+
+    <!-- Container Menu Hỗ trợ (Ban đầu ẩn) -->
+    <FrameLayout
+        android:id="@+id/layout_support_menu_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:elevation="15dp"
+        app:layout_constraintBottom_toTopOf="@id/fab_support"
+        app:layout_constraintEnd_toEndOf="parent">
+        <include
+            android:id="@+id/supportMenu"
+            layout="@layout/layout_support_menu" />
+    </FrameLayout>
+
+    <!-- Nút Hỗ trợ Chatbot (FAB) -->
+    <LinearLayout
+        android:id="@+id/fab_support"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btn_support_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_support"
+            app:tint="@color/white"
+            app:backgroundTint="#1A56DB"
+            app:fabSize="normal"
+            app:borderWidth="0dp"
+            app:elevation="0dp"
+            app:shapeAppearanceOverlay="@style/CircleShape"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

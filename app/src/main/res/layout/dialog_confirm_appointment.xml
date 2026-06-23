@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp"
+    android:layout_margin="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Xác nhận lịch hẹn!"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/confirm_appointment"
+            android:scaleType="centerInside" />
+        <!-- Lưu ý: Thay src bằng ảnh minh họa bác sĩ của bạn -->
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:stretchColumns="1">
+
+            <!-- Ngày -->
+            <TableRow android:layout_marginBottom="12dp">
+                <TextView android:text="Ngày" android:textColor="#9E9E9E" android:textSize="14sp" />
+                <TextView android:id="@+id/tvConfirmDate" android:gravity="end" android:text="Thứ 2, 18 tháng 5" android:textColor="@color/black" android:textSize="14sp" android:textStyle="bold" />
+            </TableRow>
+
+            <!-- Thời gian -->
+            <TableRow android:layout_marginBottom="12dp">
+                <TextView android:text="Thời gian" android:textColor="#9E9E9E" android:textSize="14sp" />
+                <TextView android:id="@+id/tvConfirmTime" android:gravity="end" android:text="09:00 - 09:30 CA SÁNG" android:textColor="@color/black" android:textSize="14sp" android:textStyle="bold" />
+            </TableRow>
+
+            <!-- Người khám -->
+            <TableRow android:layout_marginBottom="12dp">
+                <TextView
+                    android:text="Người khám"
+                    android:textColor="#9E9E9E"
+                    android:textSize="14sp" />
+                <TextView
+                    android:id="@+id/tvConfirmPatient"
+                    android:gravity="end"
+                    android:text="Trần Văn Toàn"
+                    android:textColor="@color/black"
+                    android:textSize="14sp" android:textStyle="bold" />
+            </TableRow>
+
+            <!-- Số điện thoại -->
+            <TableRow android:layout_marginBottom="12dp">
+                <TextView
+                    android:text="Số điện thoại"
+                    android:textColor="#9E9E9E"
+                    android:textSize="14sp" />
+                <TextView
+                    android:id="@+id/tvConfirmPhone"
+                    android:gravity="end"
+                    android:text="0363870102"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <!-- Địa chỉ -->
+            <TableRow>
+                <TextView
+                    android:text="Địa chỉ"
+                    android:textColor="#9E9E9E"
+                    android:textSize="14sp" />
+                <TextView
+                    android:id="@+id/tvConfirmAddress"
+                    android:gravity="end"
+                    android:text="Hà Nội"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:maxWidth="200dp" />
+            </TableRow>
+        </TableLayout>
+
+        <Button
+            android:id="@+id/btnDialogConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/main"
+            android:text="Xác nhận"
+            android:textAllCaps="false"
+            app:cornerRadius="28dp" />
+
+        <TextView
+            android:id="@+id/btnDialogCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"
+            android:text="Hủy"
+            android:textColor="@color/main"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

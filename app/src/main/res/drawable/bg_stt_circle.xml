@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Nền màu xanh nhạt -->
+    <solid android:color="@color/blue_light_bg" />
+    <!-- Bo tròn tối đa để tạo hình tròn -->
+    <corners android:radius="10dp" />
+    <!-- Viền màu chủ đạo xanh dương -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/main" />
+</shape>

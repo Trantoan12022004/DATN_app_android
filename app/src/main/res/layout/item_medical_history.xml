@@ -1,0 +1,95 @@
+<!-- File: res/layout/item_medical_history.xml -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <!-- Đường kẻ dọc Timeline -->
+    <View
+        android:id="@+id/viewLine"
+        android:layout_width="2dp"
+        android:layout_height="0dp"
+        android:background="#E0E0E0"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/imgDot"
+        app:layout_constraintEnd_toEndOf="@+id/imgDot" />
+
+    <!-- Dấu chấm tròn trên timeline -->
+    <View
+        android:id="@+id/imgDot"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="@drawable/ic_diamond"
+        app:layout_constraintTop_toTopOf="@+id/cardContent"
+        app:layout_constraintBottom_toBottomOf="@+id/cardContent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Nội dung chính -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardContent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imgDot"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageView
+                android:id="@+id/imgIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_done_advise"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="10/12/2024"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                app:layout_constraintStart_toEndOf="@+id/imgIcon"
+                app:layout_constraintTop_toTopOf="@+id/imgIcon" />
+
+            <TextView
+                android:id="@+id/tvSID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SID: 101224-110115419360"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="@+id/imgIcon"
+                app:layout_constraintStart_toStartOf="@+id/tvDate"
+                app:layout_constraintTop_toBottomOf="@+id/tvDate" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/result"
+                android:layout_width="wrap_content"
+                android:layout_height="25dp"
+                android:text="Kết quả khám"
+                android:textAllCaps="false"
+                android:textSize="10sp"
+                android:layout_marginEnd="10dp"
+                android:textColor="@color/white"
+                android:background="@drawable/bg_button_blue"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

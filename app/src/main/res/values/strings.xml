@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Do-an-tot-nghiep</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_home">Trang chủ</string>
+    <string name="title_package">Gói dịch vụ</string>
+    <string name="title_book">Đặt lịch</string>
+    <string name="title_schedule">Lịch hẹn</string>
+    <string name="title_profile">Cá nhân</string>
+
+    <string name="profile_info">Thông tin</string>
+    <string name="medical_history">Lịch sử khám</string>
+    <!-- Validation Messages -->
+    <string name="choose_patient_default">Chọn người khám</string>
+    <string name="error_select_patient">Vui lòng chọn người khám</string>
+    <string name="error_enter_reason">Vui lòng nhập lý do khám</string>
+    <string name="error_select_date">Vui lòng chọn ngày khám</string>
+    <string name="error_select_time">Vui lòng chọn giờ khám trong khung giờ khả dụng</string>
+    <string name="alarm_message_prefix">Lịch khám: </string>
+    <string name="error_alarm_not_found">Không tìm thấy ứng dụng báo thức</string>
+    <string name="support_faq_product_title">Tư vấn sản phẩm, dịch vụ</string>
+    <string name="support_faq_disease_title">Tư vấn bệnh lý</string>
+    <string name="support_faq_procedure_title">Tư vấn thủ tục giấy tờ</string>
+    <string name="support_faq_result_title">Tư vấn kết quả khám</string>
+    <string name="support_faq_product_desc">Tư vấn nhằm lựa chọn cacvs gói khám, ưu đãi và dịch vụ nổi bật</string>
+    <string name="support_faq_disease_desc">Tư vấn chi tiết về tình trạng bệnh lý và đưa ra lời khuyên cho khách hàng</string>
+    <string name="support_faq_procedure_desc">Hỗ trợ thủ tục giấy tờ</string>
+    <string name="support_faq_result_desc">Giải thích và tư vấn chi tiết kết quả khám bệnh\n</string>
+
+    <string name="ai_chat_title">Hỏi đáp AI</string>
+    <string name="ai_chat_hint">Hỏi trợ lý AI</string>
+    <string name="ai_bot_name">MedAI</string>
+    <string name="ai_greeting">Xin chào %1$s, tôi là %2$s - trợ lý thông minh hỗ trợ các thắc mắc về tiêm chủng tại Medlatec. Hôm nay tôi có thể giúp gì cho bạn?</string>
+    <string name="ai_disclaimer">Lưu ý: Thông tin do MedAI cung cấp chỉ mang tính chất tham khảo. Để có chỉ định chính xác nhất theo tình trạng sức khỏe cụ thể, bạn vui lòng tham khảo ý kiến trực tiếp từ Bác sĩ chuyên khoa tại cơ sở tiêm chủng nhé!</string>
+    <string name="ai_system_updating">Hiện tại hệ thống đang được cập nhật, dự kiến hoàn thành trong vài ngày tới. Xin cảm ơn!</string>
+    <string name="ai_feedback_satisfied">Hài lòng</string>
+    <string name="ai_feedback_unsatisfied">Không hài lòng</string>
+    <string name="reg_hello">Chào bạn</string>
+    <string name="reg_phone_question">Số điện thoại của bạn là gì?</string>
+        <string name="reg_vn_code">+84</string>
+        <string name="reg_clear">Xoá</string>
+        <string name="reg_confirm">Xác nhận</string>
+        <string name="reg_footer_terms">Bằng việc bấm "Xác nhận", bạn đã đồng ý thực hiện mọi giao dịch theo Quy chế hoạt động và Chính sách bảo vệ thông tin khách hàng của Umbrella Health</string>
+
+        <string name="reg_otp_sent">Mã xác nhận đã được gửi vào số %s</string>
+        <string name="reg_otp_title">Xác nhận OTP</string>
+        <string name="reg_otp_resend">Bạn chưa nhận được mã? Gửi lại</string>
+        <string name="reg_otp_timer">Có hiệu lực trong %s</string>
+
+        <string name="reg_set_pass_title">Thiết lập mật khẩu</string>
+        <string name="reg_pass_hint">Tạo mật khẩu mới</string>
+        <string name="reg_re_pass_hint">Nhập lại mật khẩu</string>
+        <string name="reg_pass_requirement">Mật khẩu yêu cầu có 6 ký tự trở lên, có ít nhất một chữ và một số. KHÔNG nhập tiếng Việt có dấu.</string>
+
+        <string name="reg_success_title">Thiết lập mật khẩu thành công</string>
+        <string name="reg_success_desc">An tâm sử dụng tiện ích Umbrella Health mang tới cho bạn</string>
+        <string name="reg_success_next">Tiếp theo</string>
+
+        <string name="reg_profile_desc">Bổ sung thông tin cơ bản giúp chúng tôi phục vụ bạn tốt hơn!</string>
+        <string name="reg_profile_title">Cập nhật thông tin cá nhân</string>
+        <string name="reg_full_name_hint">Họ và tên</string>
+        <string name="reg_gender_hint">Chọn giới tính</string>
+        <string name="reg_dob_hint">Nhập hoặc chọn ngày sinh</string>
+        <string name="reg_city_hint">Tỉnh/Thành phố sinh sống</string>
+        <string name="reg_referral_hint">Mã giới thiệu (không bắt buộc)</string>
+
+</resources>

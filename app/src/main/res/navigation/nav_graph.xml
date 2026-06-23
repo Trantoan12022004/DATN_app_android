@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.do_an_tot_nghiep.page.HomePage.HomepageFragment"
+        android:label="Trang chủ"
+        tools:layout="@layout/fragment_homepage" />
+
+    <fragment
+        android:id="@+id/navigation_package"
+        android:name="com.example.do_an_tot_nghiep.page.PackAge.PackageFragment"
+        android:label="Gói dịch vụ"
+        tools:layout="@layout/fragment_package" />
+
+    <fragment
+        android:id="@+id/navigation_appointment"
+        android:name="com.example.do_an_tot_nghiep.page.Appointment.AppointmentFragment"
+        android:label="Lịch hẹn"
+        tools:layout="@layout/fragment_appointment" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.do_an_tot_nghiep.page.Profile.ProfileFragment"
+        android:label="Cá nhân"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.do_an_tot_nghiep.page.Notification.NotificationFragment"
+        android:label="Thông báo"
+        tools:layout="@layout/fragment_notification" />
+
+    <!-- Thêm các fragment khác tương tự -->
+</navigation>
